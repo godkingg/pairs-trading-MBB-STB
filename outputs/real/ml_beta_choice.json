@@ -1,0 +1,7 @@
+{
+  "model": "rf",
+  "use_ml": true,
+  "reason": "cổng oracle qua và mô hình thắng persistence có ý nghĩa",
+  "gate_pass_he": true,
+  "gate_pass_sharpe": true
+}

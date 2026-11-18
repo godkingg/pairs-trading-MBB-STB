@@ -1,0 +1,54 @@
+{
+  "BLOCK": 20,
+  "BOOT_BLOCK": 10,
+  "BORROW_RATES": [
+    0.0,
+    0.03,
+    0.06
+  ],
+  "BURN_IN": 80,
+  "DATA_END": "2026-09-01",
+  "DATA_START": "2020-01-01",
+  "DELTA_CLIP": 0.5,
+  "ENTRY_Z": 2.0,
+  "EXIT_Z": 0.0,
+  "FEE": 0.0023,
+  "FEE_MULTS": [
+    0.0,
+    1.0,
+    2.0
+  ],
+  "FWD": 5,
+  "GAIN_GRID": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "IC_MARGIN": 0.02,
+  "IS_END": "2025-12-31",
+  "JUMP_FLAG": 0.075,
+  "KALMAN_DELTA": 0.0001,
+  "L2_MIN_HOLD": 2,
+  "N_BOOT": 1000,
+  "N_MAIN_COMPARISONS": 4,
+  "OLS_WINDOW": 60,
+  "OOS_START": "2026-01-02",
+  "PRICE_LIMIT": 0.07,
+  "PURGE": 25,
+  "REBAL_TOL": 0.1,
+  "SEED": 42,
+  "UNIVERSE": [
+    "ACB",
+    "BID",
+    "CTG",
+    "HDB",
+    "LPB",
+    "MBB",
+    "STB",
+    "TCB",
+    "VCB",
+    "VIB",
+    "VPB"
+  ],
+  "Z_WINDOW": 20
+}

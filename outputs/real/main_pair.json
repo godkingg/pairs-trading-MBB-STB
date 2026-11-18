@@ -1,0 +1,12 @@
+{
+  "pair": "MBB-STB",
+  "sym_y": "MBB",
+  "sym_x": "STB",
+  "p_value": 0.006853122516872479,
+  "p_bonf": 0.19188743047242943,
+  "p_bh": 0.16284148772926152,
+  "t_stat": -4.0142162211776755,
+  "n_pairs_screened": 28,
+  "backend": "statsmodels",
+  "rule": "p-value Engle-Granger thô thấp nhất trên IS"
+}

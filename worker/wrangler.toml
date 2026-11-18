@@ -1,0 +1,17 @@
+name = "pairs-dash-bot"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# Cron chạy theo UTC. 10:00, 14:00, 15:00 giờ Việt Nam = 03:00, 07:00, 08:00 UTC.
+# Chạy mỗi ngày; Worker tự bỏ thứ Bảy/Chủ nhật (xem kindFromTime).
+[triggers]
+crons = ["0 3 * * *", "0 7 * * *", "0 8 * * *"]
+
+[vars]
+GH_OWNER = "THAY_BANG_TEN_GITHUB_CUA_BAN"
+GH_REPO = "pairs-hedge-ratio"
+GH_WORKFLOW = "report.yml"
+GH_REF = "main"
+ALLOWED_USER_IDS = ""   # để trống = ai trong server cũng dùng được /chi_bao; điền ID Discord, ngăn cách bằng dấu phẩy, để giới hạn
+
+# Secrets (không ghi vào file này): wrangler secret put DISCORD_PUBLIC_KEY ; wrangler secret put GH_TOKEN

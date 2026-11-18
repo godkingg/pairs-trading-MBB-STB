@@ -1,0 +1,26 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+node_modules/
+.wrangler/
+.dev.vars
+
+# Kết quả nghiên cứu: mặc định không commit, TRỪ các file nhỏ mà báo cáo live (GitHub Actions) cần đọc.
+data_cache/*
+!data_cache/.gitkeep
+!data_cache/real/
+data_cache/real/*
+!data_cache/real/close.csv.gz
+outputs/real/*
+!outputs/real/coint_table.csv
+!outputs/real/beta_space.json
+!outputs/real/ml_beta_choice.json
+!outputs/real/main_pair.json
+!outputs/real/declared_params.json
+
+# Thẻ khuyến nghị sinh ra mỗi lần chạy.
+dashboard/dist/
+dashboard/local/
+
+# Khoá API (không commit; chỉ commit .env.example)
+.env

@@ -1,0 +1,12 @@
+--extra-index-url https://vnstocks.com/api/packages
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14      # BẮT BUỘC cho p-value Engle-Granger chính thức (MacKinnon)
+matplotlib>=3.8
+pyarrow>=15            # ghi/đọc parquet (không có thì tự dùng csv.gz)
+vnstock>=6.0.0,<7     # API mới (Market('dnse')); chỉ cần khi mode.txt = real
+vnstock-oapi>=0.1.1,<1
+jupyter
+pytest
