@@ -8,8 +8,8 @@ compatibility_date = "2025-01-01"
 crons = ["0 3 * * *", "0 7 * * *", "0 8 * * *"]
 
 [vars]
-GH_OWNER = "THAY_BANG_TEN_GITHUB_CUA_BAN"
-GH_REPO = "pairs-hedge-ratio"
+GH_OWNER = "godkingg"
+GH_REPO = "pairs-traiding-MBB-STB-no-backtest"
 GH_WORKFLOW = "report.yml"
 GH_REF = "main"
 ALLOWED_USER_IDS = ""   # để trống = ai trong server cũng dùng được /chi_bao; điền ID Discord, ngăn cách bằng dấu phẩy, để giới hạn
